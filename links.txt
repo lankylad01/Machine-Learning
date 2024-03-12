@@ -1,0 +1,3 @@
+https://arxiv.org/pdf/2311.05310.pdf
+https://www.researchgate.net/publication/363314127_A_Diverse_Space_Target_Dataset_with_Multi-Debris_and_Realistic_On-orbit_Environment
+https://ieeexplore.ieee.org/document/9620183
